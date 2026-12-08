@@ -4,13 +4,13 @@
     <loc>https://love-kotoba-shindan.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://love-kotoba-shindan.com/articles/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://love-kotoba-shindan.com/articles/2026-04-26-first-date-kaiwa-tsudzukanai.html</loc>
@@ -539,6 +539,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://love-kotoba-shindan.com/articles/2026-12-08-hatsumoude-date-kaiwa.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://love-kotoba-shindan.com/articles/2026-12-08-hisashiburi-aitara-gikochinai.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://love-kotoba-shindan.com/articles/2026-12-08-line-kenka-mojidake.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://love-kotoba-shindan.com/articles/kiki-jouzu-renai.html</loc>
